@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -57,6 +57,15 @@ export function RecipeSuggestions({ targetCalories }: RecipeSuggestionsProps) {
       dietaryPreferences: "Anything, but I like high-protein meals.",
     },
   });
+  
+  const { watch, handleSubmit } = form;
+  const dietaryPreferences = watch('dietaryPreferences');
+
+  useEffect(() => {
+    if (targetCalories) {
+      setError(null);
+    }
+  }, [targetCalories, dietaryPreferences]);
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
     if (!targetCalories) {
@@ -97,7 +106,7 @@ export function RecipeSuggestions({ targetCalories }: RecipeSuggestionsProps) {
       </CardHeader>
       <CardContent>
         <Form {...form}>
-          <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-4">
+          <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
             <FormField
               control={form.control}
               name="dietaryPreferences"

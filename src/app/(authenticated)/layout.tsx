@@ -33,7 +33,7 @@ export default function AuthenticatedLayout({
 
   return (
     <SidebarProvider>
-      <Sidebar>
+      <Sidebar collapsible="icon">
         <SidebarHeader>
           <Logo />
         </SidebarHeader>
@@ -84,7 +84,7 @@ export default function AuthenticatedLayout({
       </Sidebar>
       <SidebarInset>
         <header className="flex h-14 items-center gap-4 border-b bg-background/50 px-6 backdrop-blur-sm">
-          <SidebarTrigger className="md:hidden"/>
+          <SidebarTrigger />
           <div className="flex-1">
             <h1 className="text-lg font-semibold font-headline">Dashboard</h1>
           </div>
