@@ -57,6 +57,9 @@ export function CalorieCalculator({ onCalculated }: CalorieCalculatorProps) {
   const form = useForm<FormValues>({
     resolver: zodResolver(formSchema),
     defaultValues: {
+      age: undefined,
+      weight: undefined,
+      height: undefined,
       gender: "male",
       activityLevel: "light",
       goal: "maintain",
@@ -88,7 +91,7 @@ export function CalorieCalculator({ onCalculated }: CalorieCalculatorProps) {
                 <FormItem>
                   <FormLabel>Age</FormLabel>
                   <FormControl>
-                    <Input type="number" placeholder="e.g., 30" {...field} />
+                    <Input type="number" placeholder="e.g., 30" {...field} value={field.value ?? ""} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -122,7 +125,7 @@ export function CalorieCalculator({ onCalculated }: CalorieCalculatorProps) {
                 <FormItem>
                   <FormLabel>Weight (kg)</FormLabel>
                   <FormControl>
-                    <Input type="number" placeholder="e.g., 70" {...field} />
+                    <Input type="number" placeholder="e.g., 70" {...field} value={field.value ?? ""} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -135,7 +138,7 @@ export function CalorieCalculator({ onCalculated }: CalorieCalculatorProps) {
                 <FormItem>
                   <FormLabel>Height (cm)</FormLabel>
                   <FormControl>
-                    <Input type="number" placeholder="e.g., 175" {...field} />
+                    <Input type="number" placeholder="e.g., 175" {...field} value={field.value ?? ""} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
