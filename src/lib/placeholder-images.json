@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A person happily preparing a healthy meal in a bright kitchen.",
+      "imageUrl": "https://picsum.photos/seed/weightify-hero/600/400",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "recipe",
+      "description": "A delicious and healthy-looking salad in a bowl.",
+      "imageUrl": "https://picsum.photos/seed/weightify-recipe/400/300",
+      "imageHint": "healthy salad"
+    },
+    {
+      "id": "workout",
+      "description": "A person in workout gear doing stretching exercises.",
+      "imageUrl": "https://picsum.photos/seed/weightify-workout/400/300",
+      "imageHint": "person stretching"
+    }
+  ]
 }
