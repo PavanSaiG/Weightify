@@ -76,45 +76,51 @@ export default function Home() {
               </div>
             </div>
             <div className="mx-auto grid max-w-5xl items-start gap-8 sm:grid-cols-2 md:gap-12 lg:grid-cols-3 mt-12">
-              <Card>
-                <CardHeader className="flex flex-row items-center gap-4">
-                  <div className="bg-primary/10 p-3 rounded-full">
-                    <Target className="w-6 h-6 text-primary" />
-                  </div>
-                  <CardTitle>Calorie Calculator</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-sm text-muted-foreground">
-                    Calculate your daily calorie needs based on your unique body metrics, activity level, and weight goals.
-                  </p>
-                </CardContent>
-              </Card>
-              <Card>
-                <CardHeader className="flex flex-row items-center gap-4">
-                  <div className="bg-primary/10 p-3 rounded-full">
-                    <UtensilsCrossed className="w-6 h-6 text-primary" />
-                  </div>
-                  <CardTitle>AI Recipe Suggestions</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-sm text-muted-foreground">
-                    Get delicious, AI-powered meal ideas that fit your calorie targets and dietary preferences.
-                  </p>
-                </CardContent>
-              </Card>
-              <Card>
-                <CardHeader className="flex flex-row items-center gap-4">
-                  <div className="bg-primary/10 p-3 rounded-full">
-                    <Dumbbell className="w-6 h-6 text-primary" />
-                  </div>
-                  <CardTitle>AI Workout Planner</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-sm text-muted-foreground">
-                    Discover effective, AI-suggested workouts to help you burn calories and build strength.
-                  </p>
-                </CardContent>
-              </Card>
+              <Link href="/dashboard" className="block hover:scale-105 transition-transform">
+                <Card className="h-full">
+                  <CardHeader className="flex flex-row items-center gap-4">
+                    <div className="bg-primary/10 p-3 rounded-full">
+                      <Target className="w-6 h-6 text-primary" />
+                    </div>
+                    <CardTitle>Calorie Calculator</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-sm text-muted-foreground">
+                      Calculate your daily calorie needs based on your unique body metrics, activity level, and weight goals.
+                    </p>
+                  </CardContent>
+                </Card>
+              </Link>
+              <Link href="/dashboard" className="block hover:scale-105 transition-transform">
+                <Card className="h-full">
+                  <CardHeader className="flex flex-row items-center gap-4">
+                    <div className="bg-primary/10 p-3 rounded-full">
+                      <UtensilsCrossed className="w-6 h-6 text-primary" />
+                    </div>
+                    <CardTitle>AI Recipe Suggestions</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-sm text-muted-foreground">
+                      Get delicious, AI-powered meal ideas that fit your calorie targets and dietary preferences.
+                    </p>
+                  </CardContent>
+                </Card>
+              </Link>
+              <Link href="/dashboard" className="block hover:scale-105 transition-transform">
+                <Card className="h-full">
+                  <CardHeader className="flex flex-row items-center gap-4">
+                    <div className="bg-primary/10 p-3 rounded-full">
+                      <Dumbbell className="w-6 h-6 text-primary" />
+                    </div>
+                    <CardTitle>AI Workout Planner</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <p className="text-sm text-muted-foreground">
+                      Discover effective, AI-suggested workouts to help you burn calories and build strength.
+                    </p>
+                  </CardContent>
+                </Card>
+              </Link>
             </div>
           </div>
         </section>
