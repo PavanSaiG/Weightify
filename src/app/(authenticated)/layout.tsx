@@ -29,6 +29,19 @@ function AuthLayoutContent({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const { state } = useSidebar();
 
+  const getPageTitle = () => {
+    switch (pathname) {
+      case "/dashboard":
+        return "Dashboard";
+      case "/profile":
+        return "Profile";
+      case "/settings":
+        return "Settings";
+      default:
+        return "Dashboard";
+    }
+  };
+
   return (
     <>
       <Sidebar collapsible="icon">
@@ -50,16 +63,24 @@ function AuthLayoutContent({ children }: { children: React.ReactNode }) {
               </SidebarMenuButton>
             </SidebarMenuItem>
             <SidebarMenuItem>
-              <SidebarMenuButton asChild disabled tooltip="Profile">
-                <Link href="#">
+               <SidebarMenuButton
+                asChild
+                isActive={pathname === "/profile"}
+                tooltip="Profile"
+              >
+                <Link href="/profile">
                   <User />
                   <span>Profile</span>
                 </Link>
               </SidebarMenuButton>
             </SidebarMenuItem>
             <SidebarMenuItem>
-              <SidebarMenuButton asChild disabled tooltip="Settings">
-                <Link href="#">
+               <SidebarMenuButton
+                asChild
+                isActive={pathname === "/settings"}
+                tooltip="Settings"
+              >
+                <Link href="/settings">
                   <Settings />
                   <span>Settings</span>
                 </Link>
@@ -84,7 +105,7 @@ function AuthLayoutContent({ children }: { children: React.ReactNode }) {
         <header className="flex h-14 items-center gap-4 border-b bg-background/50 px-6 backdrop-blur-sm">
           <SidebarTrigger />
           <div className="flex-1">
-            <h1 className="text-lg font-semibold font-headline">Dashboard</h1>
+            <h1 className="text-lg font-semibold font-headline">{getPageTitle()}</h1>
           </div>
           <Button variant="ghost" size="icon" asChild>
             <Link href="/">
