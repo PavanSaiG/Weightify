@@ -23,14 +23,16 @@ export function Logo() {
           </linearGradient>
         </defs>
         {/* Base of the scale */}
-        <path d="M4 20H20" stroke="url(#scale-gradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
-        <path d="M12 16V20" stroke="url(#scale-gradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M4 21H20" stroke="url(#scale-gradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M12 17V21" stroke="url(#scale-gradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
 
-        {/* The 'W' shape integrated with the scale plates */}
-        <path d="M4 12L8 4L12 12L16 4L20 12" stroke="url(#scale-gradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+        {/* The 'W' shape as the scale plates */}
+        <path d="M5 13L9 5L12 13L15 5L19 13" stroke="url(#scale-gradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
 
-        {/* Scale top bar/beam */}
-        <path d="M2 4H22" stroke="url(#scale-gradient)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+        {/* Dumbbell as the scale top bar/beam */}
+        <path d="M2 5H6" stroke="url(#scale-gradient)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M18 5H22" stroke="url(#scale-gradient)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M6 5H18" stroke="url(#scale-gradient)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
       </svg>
       <span className="font-bold text-lg font-headline">Weightify</span>
     </div>
