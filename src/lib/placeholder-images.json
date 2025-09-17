@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "A person happily preparing a healthy meal in a bright kitchen.",
-      "imageUrl": "https://picsum.photos/seed/weightify-hero/600/400",
-      "imageHint": "healthy food"
+      "description": "A minimalist, aesthetic photo of a single, vibrant green leaf resting on a smooth, grey scale. The scale's digital display shows '55.0' in a clean, sans-serif font. The background is a soft, pastel gradient of light blue and white. The lighting is gentle and diffused, creating a serene and modern atmosphere.",
+      "imageUrl": "https://picsum.photos/seed/leaf-scale/600/400",
+      "imageHint": "leaf scale"
     },
     {
       "id": "recipe",
