@@ -11,11 +11,11 @@ const activityLevels = {
 
 // Weight goal adjustments (calories per day)
 const goalAdjustments = {
-  lose_1: -1100, // Aggressive weight loss
-  lose_0.5: -550, // Mild weight loss
+  "lose_1": -1100, // Aggressive weight loss
+  "lose_0.5": -550, // Mild weight loss
   maintain: 0,
-  gain_0.25: 275, // Mild weight gain
-  gain_0.5: 550, // Aggressive weight gain
+  "gain_0.25": 275, // Mild weight gain
+  "gain_0.5": 550, // Aggressive weight gain
 };
 
 // Safety thresholds
