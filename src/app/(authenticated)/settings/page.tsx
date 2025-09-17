@@ -1,5 +1,6 @@
 "use client"
 
+import { useTheme } from "next-themes";
 import {
   Card,
   CardContent,
@@ -13,6 +14,8 @@ import { Separator } from "@/components/ui/separator"
 import { Button } from "@/components/ui/button"
 
 export default function SettingsPage() {
+  const { theme, setTheme } = useTheme();
+
   return (
     <div className="max-w-3xl mx-auto space-y-8">
       <Card>
@@ -30,7 +33,11 @@ export default function SettingsPage() {
                 Enjoy a darker, more eye-friendly interface.
               </span>
             </Label>
-            <Switch id="dark-mode" />
+            <Switch 
+              id="dark-mode"
+              checked={theme === 'dark'}
+              onCheckedChange={(checked) => setTheme(checked ? 'dark' : 'light')}
+            />
           </div>
         </CardContent>
       </Card>
