@@ -11,27 +11,21 @@ export function Logo() {
       >
         <defs>
           <linearGradient
-            id="comet-gradient"
-            x1="12"
-            y1="2"
-            x2="12"
-            y2="22"
+            id="scale-gradient"
+            x1="3"
+            y1="3"
+            x2="21"
+            y2="21"
             gradientUnits="userSpaceOnUse"
           >
             <stop stopColor="#007CF0" />
             <stop offset="1" stopColor="#F900B3" />
           </linearGradient>
         </defs>
-        <path
-          d="M12 2C12 2 13.6 7.6 22 8C16.4 9.6 14 14 14 14C14 14 12.4 8.4 4 8C9.6 6.4 12 2 12 2Z"
-          fill="url(#comet-gradient)"
-          transform="rotate(15 12 12)"
-        />
-        <path
-          d="M15 14C15 14 16 18.4 21 20C17.2 20.8 16 22 16 22C16 22 15 17.6 10 16C12.8 15.2 15 14 15 14Z"
-          fill="url(#comet-gradient)"
-          transform="rotate(15 12 12)"
-        />
+        <path d="M3 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3Z" stroke="url(#scale-gradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M12 7V17" stroke="url(#scale-gradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M8 12H16" stroke="url(#scale-gradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+        <path d="M12 12C13.6569 12 15 10.6569 15 9C15 7.34315 13.6569 6 12 6C10.3431 6 9 7.34315 9 9C9 10.6569 10.3431 12 12 12Z" stroke="url(#scale-gradient)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
       </svg>
       <span className="font-bold text-lg font-headline">Weightify</span>
     </div>
