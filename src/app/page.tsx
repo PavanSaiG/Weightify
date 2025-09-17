@@ -15,10 +15,10 @@ export default function Home() {
         <Link href="#" className="flex items-center justify-center" prefetch={false}>
           <Logo />
         </Link>
-        <nav className="ml-auto flex gap-4 sm:gap-6">
+        <nav className="ml-auto flex gap-4 sm:gap-6 items-center">
           <Link
             href="/login"
-            className="text-sm font-medium hover:underline underline-offset-4"
+            className="text-sm font-medium hover:underline underline-offset-4 text-blue-600"
             prefetch={false}
           >
             Login
