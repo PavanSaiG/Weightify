@@ -20,22 +20,20 @@ import {
   SidebarFooter,
   SidebarTrigger,
   SidebarInset,
+  useSidebar,
 } from "@/components/ui/sidebar";
 import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/logo";
 
-export default function AuthenticatedLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+function AuthLayoutContent({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  const { state } = useSidebar();
 
   return (
-    <SidebarProvider>
+    <>
       <Sidebar collapsible="icon">
         <SidebarHeader>
-          <Logo />
+          <Logo showText={state === 'expanded'} />
         </SidebarHeader>
         <SidebarContent>
           <SidebarMenu>
@@ -97,6 +95,19 @@ export default function AuthenticatedLayout({
         </header>
         <main className="flex-1 p-4 md:p-6 lg:p-8">{children}</main>
       </SidebarInset>
+    </>
+  );
+}
+
+
+export default function AuthenticatedLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <SidebarProvider>
+      <AuthLayoutContent>{children}</AuthLayoutContent>
     </SidebarProvider>
   );
 }

@@ -1,4 +1,4 @@
-export function Logo() {
+export function Logo({ showText = true }: { showText?: boolean }) {
   return (
     <div className="flex items-center gap-2">
       <svg
@@ -34,7 +34,7 @@ export function Logo() {
         <path d="M18 5H22" stroke="url(#scale-gradient)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
         <path d="M6 5H18" stroke="url(#scale-gradient)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
       </svg>
-      <span className="font-bold text-lg font-headline">Weightify</span>
+      {showText && <span className="font-bold text-lg font-headline">Weightify</span>}
     </div>
   );
 }
